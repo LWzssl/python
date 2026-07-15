@@ -93,8 +93,8 @@ def build_scm_relation_insert(ws):
     return lines, len(vals)
 
 def main():
-    xlsx = r"c:\Users\liangQUQ\Desktop\项目集合\烟台银行\白名单sql\白名单-金潮-君兴-双塔-兴隆盛-招金矿业20260707.xlsx"
-    out = r"c:\Users\liangQUQ\Desktop\项目集合\烟台银行\白名单sql\sql20260707.sql"
+    xlsx = r"c:\Users\liangQUQ\Desktop\项目集合\烟台银行\白名单sql\双塔20260715.xlsx"
+    out = r"c:\Users\liangQUQ\Desktop\项目集合\烟台银行\白名单sql\sql20260715.sql"
     wb = openpyxl.load_workbook(xlsx, read_only=True, data_only=True)
     list_lines, list_count = build_scm_list_insert(wb.worksheets[0])
     relation_lines, relation_count = build_scm_relation_insert(wb.worksheets[1])
