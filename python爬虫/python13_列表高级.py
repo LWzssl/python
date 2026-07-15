@@ -55,5 +55,5 @@ print(a_list)
 # a_list.pop()
 # print(a_list)
 # 根据元素的值进行删除
-a_list.remove(2)
+# a_list.remove(2)
 print(a_list)
